@@ -54,6 +54,21 @@ export const EXPERIENCES = [
     ],
     technologies: ['Apex', 'Apex Triggers', 'LWC', 'Aura Components', 'Salesforce Admin', 'Flows', 'SOQL', 'REST APIs', 'Git']
   },
+   {
+    role: 'Python Developer',
+    company: 'Cognifyz Technologies · Internship',
+    period: 'May 2025 - Aug 2025 · 4 mos',
+    type: 'Internship',
+    isCurrent: false,
+    location: 'Remote',
+    description: 'Worked as a Python Developer Intern on core programming tasks and automation scripts.',
+    responsibilities: [
+      'Developed backend logic, data processing routines, and automation scripts using Python.',
+      'Utilized developer tools, version control with Git, and executed unit tests.',
+      'Collaborated remotely on software development deliverables and problem solving.'
+    ],
+    technologies: ['Python (Programming Language)', 'Developer Tools', 'Automation Scripts', 'Git']
+  },
   {
     role: 'Web & Salesforce Developer',
     company: 'Freelance & Independent Projects',
