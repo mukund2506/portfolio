@@ -157,7 +157,7 @@ export default function App() {
 
             <div className="btn-container">
               <a
-                href={`${import.meta.env.BASE_URL}assets/aistudio/Mukund_Jagani_Resume_Salesforce_60851bff.pdf`}
+                href="https://mukund2506.github.io/portfolio/asset/Mukund%20Jagani%20Resume%20Salesforce.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-color-2"
@@ -238,11 +238,11 @@ export default function App() {
               </div>
 
               <p className="company-description">
-                Working on Salesforce projects in the <strong>Life Sciences</strong> domain for global pharmaceutical and biotechnology clients (joined as Salesforce Trainee in Dec 2024, promoted to Salesforce Developer in Mar 2025). Developed Lightning (Aura) components with Apex controllers including a query builder, Kanban board, and filterable record catalog; built CSV batch upload/import features with import history and batch revert; wrote Apex test classes; and generated Excel upload templates with ExcelJS.
+                Developing and customizing enterprise Salesforce solutions using Apex, Lightning Web Components (LWC), <strong>Aura Components</strong>, and Flow automations. Configuring custom objects, validation rules, user security, and REST API integrations adhering to Governor Limits.
               </p>
 
               <div className="company-tags">
-                {['Apex & Batch Apex', 'LWC & LWC Events', 'Aura Components', 'Claudeforce', 'Salesforce MCP Servers', 'SOQL', 'Flows', 'Experience Cloud', 'ExcelJS'].map(skill => (
+                {['Apex & Triggers', 'Lightning Web Components (LWC)', 'Aura Components', 'Cloudforce', 'Flow Builder', 'Salesforce Admin', 'SOQL', 'REST APIs', 'Git'].map(skill => (
                   <span key={skill} className="company-tag-pill">
                     {skill}
                   </span>
@@ -351,8 +351,8 @@ export default function App() {
                   <article>
                     <img decoding="async" src={checkmarkIcon} alt="Experience icon" className="icon" />
                     <div>
-                      <h3>Claudeforce</h3>
-                      <p>Salesforce + Claude</p>
+                      <h3>Cloudforce</h3>
+                      <p>Experienced</p>
                     </div>
                   </article>
                 </div>
