@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { AnimatedBackground } from './components/AnimatedBackground';
 import './originalPortfolio.css';
 
-// Original assets downloaded from https://mukund2506.github.io/portfolio/asset/
 import profilePic from './assets/original/P1280417.png';
 import checkmarkIcon from './assets/original/checkmark.png';
 import linkedinIcon from './assets/original/linkedin.png';
@@ -11,7 +10,6 @@ import emailIcon from './assets/original/email.png';
 import trailIcon from './assets/original/trail-logo.png';
 import mahardhiLogo from './assets/original/mahardhi-logo.svg';
 
-// Exact typing text array from https://mukund2506.github.io/portfolio/
 const TYPING_TEXTS = [
   'Salesforce Developer',
   'Salesforce Admin',
@@ -27,7 +25,6 @@ export default function App() {
   const [charIndex, setCharIndex] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
 
-  // Typing animation
   useEffect(() => {
     const currentWord = TYPING_TEXTS[textIndex];
     let timer: ReturnType<typeof setTimeout>;
@@ -58,7 +55,6 @@ export default function App() {
 
   const menuRef = React.useRef<HTMLDivElement>(null);
 
-  // Close hamburger menu on outside click
   useEffect(() => {
     const handleOutsideClick = (e: MouseEvent) => {
       if (menuOpen && menuRef.current && !menuRef.current.contains(e.target as Node)) {
@@ -69,7 +65,6 @@ export default function App() {
     return () => document.removeEventListener('mousedown', handleOutsideClick);
   }, [menuOpen]);
 
-  // Scroll to top button visibility
   useEffect(() => {
     const handleScroll = () => {
       if (window.scrollY > 200) {
@@ -88,12 +83,9 @@ export default function App() {
 
   return (
     <div className="portfolio-wrapper" style={{ position: 'relative', minHeight: '100vh' }}>
-      {/* Dynamic Animated Canvas Background */}
       <AnimatedBackground />
 
-      {/* Main Content Layer */}
       <div style={{ position: 'relative', zIndex: 10 }}>
-        {/* Desktop Navigation */}
         <nav id="desktop-nav">
           <div className="logo">Mukund Jagani</div>
           <div>
@@ -105,7 +97,6 @@ export default function App() {
           </div>
         </nav>
 
-        {/* Mobile Hamburger Navigation */}
         <nav id="hamburger-nav">
           <div className="logo">Mukund Jagani</div>
           <div className="hamburger-menu" ref={menuRef}>
@@ -135,7 +126,6 @@ export default function App() {
           </div>
         </nav>
 
-        {/* Profile / Hero Section */}
         <section id="profile">
           <div className="section__pic-container">
             <img
@@ -180,10 +170,9 @@ export default function App() {
           </div>
         </section>
 
-        {/* About Section */}
         <section id="about">
           <p className="section__text__p1">Get To Know More</p>
-          <h1 className="title" id="aboutTitle">About Me</h1>
+          <h1 className="title">About Me</h1>
           <div className="section-container" style={{ marginTop: '1.5rem' }}>
             <p>
               I am a <strong>Salesforce Developer/Admin</strong> with hands-on experience in designing, customizing, and optimizing Salesforce solutions to meet business requirements and improve operational efficiency.
@@ -201,15 +190,12 @@ export default function App() {
 
         <br /><br />
 
-        {/* Experience Section */}
         <section id="experience">
           <p className="section__text__p1">Explore My</p>
           <h1 className="title">Experience</h1>
           <br />
 
-          {/* Professional Work Experience & Internships */}
           <div className="company-experience-list">
-            {/* Current Professional Role: Mahardhi Techlabs LLP */}
             <div className="details-container company-card">
               <div className="company-card-header">
                 <div className="company-logo-info">
@@ -253,7 +239,6 @@ export default function App() {
 
           <div className="experience-details-container">
             <div className="about-containers">
-              {/* Technical Proficiencies */}
               <div className="details-container">
                 <h2 className="experience-sub-title">Technical Proficiencies</h2>
                 <div className="article-container">
@@ -302,7 +287,6 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Salesforce Expertise */}
               <div className="details-container">
                 <h2 className="experience-sub-title">Salesforce Expertise</h2>
                 <div className="article-container">
@@ -361,7 +345,6 @@ export default function App() {
           </div>
         </section>
 
-        {/* Contact Section */}
         <section id="contact">
           <p className="section__text__p1">Get in Touch</p>
           <h1 className="title">Contact Me</h1>
@@ -371,7 +354,7 @@ export default function App() {
               <p><a href="mailto:mukundjagani@gmail.com">mukundjagani@gmail.com</a></p>
             </div>
             <div className="contact-info-container">
-              <img decoding="async" src={trailIcon} style={{ height: '40px', width: '40px' }} alt="trail icon" className="icon contact-icon trail-icon" />
+              <img decoding="async" src={trailIcon} style={{ height: '40px', width: '40px' }} alt="trail icon" className="icon contact-icon" />
               <p><a href="https://www.salesforce.com/trailblazer/mjagani01" target="_blank" rel="noopener noreferrer">Mukund Jagani</a></p>
             </div>
             <div className="contact-info-container">
@@ -381,22 +364,18 @@ export default function App() {
           </div>
         </section>
 
-        {/* Footer */}
         <footer>
           <nav>
-            <div className="nav-links-container">
-              <ul className="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#contact">Contact</a></li>
-              </ul>
-            </div>
+            <ul className="nav-links">
+              <li><a href="#about">About</a></li>
+              <li><a href="#experience">Experience</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
           </nav>
           <br /><br />
           <p>Copyright &#169; 2024 @Mukund Jagani. All Rights Reserved.</p>
         </footer>
 
-        {/* Scroll To Top Button */}
         {showTopBtn && (
           <button id="goTopBtn" title="Go to top" onClick={scrollToTop}>
             &#8679;

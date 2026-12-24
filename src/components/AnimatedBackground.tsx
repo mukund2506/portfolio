@@ -15,14 +15,12 @@ export const AnimatedBackground: React.FC = () => {
     let height = (canvas.height = window.innerHeight);
 
     const handleResize = () => {
-      if (!canvas) return;
       width = canvas.width = window.innerWidth;
       height = canvas.height = window.innerHeight;
     };
 
     window.addEventListener('resize', handleResize);
 
-    // Particle definition
     interface Particle {
       x: number;
       y: number;
@@ -49,7 +47,6 @@ export const AnimatedBackground: React.FC = () => {
       });
     }
 
-    // Mouse tracking for interactive connection
     const mouse = { x: -1000, y: -1000, maxDist: 150 };
 
     const handleMouseMove = (e: MouseEvent) => {
@@ -70,25 +67,21 @@ export const AnimatedBackground: React.FC = () => {
     const render = () => {
       ctx.clearRect(0, 0, width, height);
 
-      // Draw and update particles
       for (let i = 0; i < particles.length; i++) {
         const p = particles[i];
 
         p.x += p.vx;
         p.y += p.vy;
 
-        // Bounce on edges
         if (p.x < 0 || p.x > width) p.vx *= -1;
         if (p.y < 0 || p.y > height) p.vy *= -1;
 
-        // Draw particle dot
         ctx.beginPath();
         ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
         ctx.fillStyle = p.color;
         ctx.globalAlpha = p.baseAlpha;
         ctx.fill();
 
-        // Connect particles to each other
         for (let j = i + 1; j < particles.length; j++) {
           const p2 = particles[j];
           const dx = p.x - p2.x;
@@ -107,7 +100,6 @@ export const AnimatedBackground: React.FC = () => {
           }
         }
 
-        // Connect particle to mouse cursor
         const mdx = p.x - mouse.x;
         const mdy = p.y - mouse.y;
         const mDist = Math.sqrt(mdx * mdx + mdy * mdy);
@@ -140,18 +132,9 @@ export const AnimatedBackground: React.FC = () => {
 
   return (
     <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden bg-gradient-to-br from-[#f8fafc] via-[#f1f5f9] to-[#e2e8f0]">
-      {/* Soft atmospheric ambient glow orbs */}
-      <div 
-        className="absolute top-10 left-1/4 w-[500px] h-[500px] bg-sky-200/40 rounded-full blur-[140px] pointer-events-none" 
-      />
-      <div 
-        className="absolute bottom-20 right-1/4 w-[450px] h-[450px] bg-blue-200/40 rounded-full blur-[140px] pointer-events-none" 
-      />
-      <div 
-        className="absolute top-1/2 right-10 w-[350px] h-[350px] bg-indigo-100/50 rounded-full blur-[120px] pointer-events-none" 
-      />
-
-      {/* Interactive Canvas */}
+      <div className="absolute top-10 left-1/4 w-[500px] h-[500px] bg-sky-200/40 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute bottom-20 right-1/4 w-[450px] h-[450px] bg-blue-200/40 rounded-full blur-[140px] pointer-events-none" />
+      <div className="absolute top-1/2 right-10 w-[350px] h-[350px] bg-indigo-100/50 rounded-full blur-[120px] pointer-events-none" />
       <canvas ref={canvasRef} className="block w-full h-full" />
     </div>
   );

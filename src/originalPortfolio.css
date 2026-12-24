@@ -1,5 +1,3 @@
-/* Original styles from https://mukund2506.github.io/portfolio/ enhanced with comprehensive responsive media queries */
-
 * {
   margin: 0;
   padding: 0;
@@ -16,7 +14,6 @@ body,
 
 body {
   font-family: "Poppins", sans-serif;
-  overflow-x: hidden;
   color: #1a1a1a;
   background-color: #f8fafc;
   position: relative;
@@ -32,15 +29,11 @@ p {
   color: rgb(85, 85, 85);
 }
 
-/* TRANSITIONS */
 a,
 .btn {
   transition: all 300ms ease;
 }
 
-/* ==========================================================================
-   DESKTOP NAVIGATION
-   ========================================================================== */
 nav,
 .nav-links {
   display: flex;
@@ -89,9 +82,6 @@ a:hover {
   cursor: default;
 }
 
-/* ==========================================================================
-   HAMBURGER NAVIGATION (MOBILE / TABLET)
-   ========================================================================== */
 #hamburger-nav {
   display: none;
   justify-content: space-between;
@@ -194,9 +184,6 @@ a:hover {
   background-color: #f1f5f9;
 }
 
-/* ==========================================================================
-   SECTIONS GENERAL
-   ========================================================================== */
 section {
   padding-top: 4vh;
   margin: 0 10rem;
@@ -225,9 +212,6 @@ section {
   letter-spacing: -0.02em;
 }
 
-/* ==========================================================================
-   PROFILE / HERO SECTION
-   ========================================================================== */
 #profile {
   display: flex;
   justify-content: center;
@@ -291,7 +275,6 @@ section {
   gap: 1.25rem;
 }
 
-/* ICONS */
 .icon {
   cursor: pointer;
   height: 2rem;
@@ -304,7 +287,6 @@ section {
   transform: translateY(-2px);
 }
 
-/* BUTTONS */
 .btn-container {
   display: flex;
   justify-content: center;
@@ -360,9 +342,6 @@ section {
   transform: translateY(-2px);
 }
 
-/* ==========================================================================
-   ABOUT SECTION
-   ========================================================================== */
 #about {
   position: relative;
   padding-bottom: 2rem;
@@ -375,9 +354,6 @@ section {
   text-align: justify;
 }
 
-/* ==========================================================================
-   EXPERIENCE SECTION
-   ========================================================================== */
 #experience {
   position: relative;
 }
@@ -389,7 +365,6 @@ section {
   margin-bottom: 1.5rem;
 }
 
-/* Company Experience Cards */
 .company-experience-list {
   max-width: 900px;
   margin: 0 auto 2.5rem auto;
@@ -466,17 +441,6 @@ section {
   text-align: left;
 }
 
-.company-sub-type {
-  color: #64748b;
-  font-weight: 500;
-}
-
-.company-location {
-  color: #64748b;
-  font-size: 0.85rem;
-  margin: 0;
-}
-
 .company-badge-box {
   display: flex;
   align-items: center;
@@ -495,12 +459,6 @@ section {
   background-color: #dcfce7;
   color: #15803d;
   border: 1px solid #bbf7d0;
-}
-
-.intern-badge {
-  background-color: #eff6ff;
-  color: #1d4ed8;
-  border: 1px solid #bfdbfe;
 }
 
 .company-description {
@@ -532,7 +490,6 @@ section {
   background-color: #e2e8f0;
 }
 
-/* Skills proficiencies */
 .experience-details-container {
   display: flex;
   justify-content: center;
@@ -594,53 +551,6 @@ article p {
   visibility: visible !important;
 }
 
-/* ==========================================================================
-   PROJECTS SECTION
-   ========================================================================== */
-#projects {
-  position: relative;
-}
-
-.color-container {
-  border-color: rgba(203, 213, 225, 0.8);
-  background: rgba(255, 255, 255, 0.85);
-  backdrop-filter: blur(8px);
-}
-
-.project-card {
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.project-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-}
-
-.project-img {
-  border-radius: 1rem;
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  margin: auto;
-}
-
-.project-title {
-  margin: 1.25rem 0 0.75rem;
-  color: #0f172a;
-  font-size: 1.25rem;
-}
-
-.project-btn {
-  color: black;
-  border-color: rgb(163, 163, 163);
-  width: 7.5rem;
-  padding: 0.65rem 1rem;
-  font-size: 0.9rem;
-}
-
-/* ==========================================================================
-   CONTACT SECTION
-   ========================================================================== */
 #contact {
   display: flex;
   justify-content: center;
@@ -693,9 +603,6 @@ article p {
   width: 2.2rem;
 }
 
-/* ==========================================================================
-   FOOTER SECTION
-   ========================================================================== */
 footer {
   padding: 2.5rem 0 3rem;
   margin-top: 3rem;
@@ -721,9 +628,6 @@ footer p {
   margin-top: 1rem;
 }
 
-/* ==========================================================================
-   SCROLL TO TOP BUTTON
-   ========================================================================== */
 #goTopBtn {
   position: fixed;
   bottom: 24px;
@@ -749,11 +653,6 @@ footer p {
   transform: translateY(-2px);
 }
 
-/* ==========================================================================
-   RESPONSIVE MEDIA QUERIES
-   ========================================================================== */
-
-/* 1. Large Monitors & Ultra-wide displays */
 @media screen and (min-width: 1401px) {
   section {
     max-width: 1240px;
@@ -762,14 +661,12 @@ footer p {
   }
 }
 
-/* 2. Standard Desktops and Laptops */
 @media screen and (max-width: 1400px) {
   section {
     margin: 0 5rem;
   }
 }
 
-/* 3. Small Laptops and Landscape Tablets */
 @media screen and (max-width: 1200px) {
   #desktop-nav {
     display: none;
@@ -805,23 +702,8 @@ footer p {
   .details-container {
     width: 100%;
   }
-
-  /* Projects 2-column layout on medium screens */
-  #projects .about-containers {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem;
-  }
-
-  #projects .about-containers > :last-child:nth-child(odd) {
-    grid-column: span 2;
-    max-width: 520px;
-    margin: 0 auto;
-    width: 100%;
-  }
 }
 
-/* 4. Medium Tablets Portrait (iPad, Android Tablets) */
 @media screen and (max-width: 992px) {
   section {
     margin: 0 2.5rem;
@@ -855,7 +737,6 @@ footer p {
   }
 }
 
-/* 5. Small Tablets & Large Phones (Phablets) */
 @media screen and (max-width: 768px) {
   section {
     margin: 0 1.5rem;
@@ -885,19 +766,6 @@ footer p {
     line-height: 1.75;
   }
 
-  /* Projects stack on mobile / tablet portrait */
-  #projects .about-containers {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-
-  #projects .about-containers > :last-child:nth-child(odd) {
-    grid-column: auto;
-    max-width: 100%;
-  }
-
-  /* Article container grid layout for stability */
   .article-container {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -930,7 +798,6 @@ footer p {
   }
 }
 
-/* 6. Standard Mobile Devices */
 @media screen and (max-width: 600px) {
   section {
     margin: 0 1.2rem;
@@ -970,7 +837,6 @@ footer p {
     font-size: 0.85rem;
   }
 
-  /* Company Experience Cards on Mobile */
   .company-card {
     padding: 1.25rem 1rem;
     border-radius: 1.5rem;
@@ -1024,28 +890,6 @@ footer p {
     margin-bottom: 1.2rem;
   }
 
-  .project-img {
-    height: 160px;
-  }
-
-  .project-title {
-    font-size: 1.15rem;
-    margin: 1rem 0 0.5rem;
-  }
-
-  .project-btn-container {
-    gap: 0.5rem;
-    width: 100%;
-  }
-
-  .project-btn {
-    width: auto;
-    flex: 1 1 0;
-    min-height: 42px;
-    padding: 0.6rem 0.5rem;
-    font-size: 0.85rem;
-  }
-
   .contact-info-container {
     margin: 0.5rem 0;
   }
@@ -1065,7 +909,6 @@ footer p {
   }
 }
 
-/* 7. Compact Mobile Phones (iPhone 12/13/14/15, Pixel) */
 @media screen and (max-width: 480px) {
   section {
     margin: 0 0.9rem;
@@ -1134,7 +977,6 @@ footer p {
   }
 }
 
-/* 8. Small Screens (iPhone SE, Galaxy S compact) */
 @media screen and (max-width: 375px) {
   section {
     margin: 0 0.65rem;
@@ -1183,7 +1025,6 @@ footer p {
   }
 }
 
-/* 9. Extra Small Screens (Galaxy Fold folded, 320px) */
 @media screen and (max-width: 320px) {
   section {
     margin: 0 0.5rem;
@@ -1213,7 +1054,6 @@ footer p {
   }
 }
 
-/* 10. Touch-First Device Optimizations */
 @media (hover: none) and (pointer: coarse) {
   .icon:hover {
     transform: none;
@@ -1221,8 +1061,7 @@ footer p {
 
   .btn-color-1:hover,
   .btn-color-2:hover,
-  .company-card:hover,
-  .project-card:hover {
+  .company-card:hover {
     transform: none;
   }
 
@@ -1233,7 +1072,6 @@ footer p {
   }
 }
 
-/* 11. Accessibility: Prefers Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1254,7 +1092,6 @@ footer p {
   }
 }
 
-/* 12. Print Styles */
 @media print {
   #desktop-nav,
   #hamburger-nav,
