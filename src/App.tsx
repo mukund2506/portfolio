@@ -157,7 +157,7 @@ export default function App() {
 
             <div className="btn-container">
               <a
-                href="https://mukund2506.github.io/portfolio/asset/Mukund%20Jagani%20Resume%20Salesforce.pdf"
+                href="https://mukund2506.github.io/portfolio12/asset/Mukund%20Jagani%20Resume%20Salesforce.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-color-2"
