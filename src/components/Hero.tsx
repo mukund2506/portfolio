@@ -31,7 +31,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
 
   useEffect(() => {
     const currentFullTitle = titles[titleIndex];
-    let timer: NodeJS.Timeout;
+    let timer: ReturnType<typeof setTimeout>;
 
     if (!isDeleting) {
       if (displayText.length < currentFullTitle.length) {
@@ -88,7 +88,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResume }) => {
           </div>
 
           <p className="text-sm text-slate-300 max-w-xl leading-relaxed">
-            Salesforce Developer at <strong className="text-white">{PERSONAL_INFO.company}</strong> (Sep 2025 – Present) specializing in designing, customizing, and scaling Salesforce CRM solutions with Apex, LWC, Flow automations, and modern web applications.
+            Salesforce Developer at <strong className="text-white">{PERSONAL_INFO.company}</strong> ({PERSONAL_INFO.period}) specializing in designing, customizing, and scaling Salesforce CRM solutions with Apex, LWC, Flow automations, and modern web applications.
           </p>
 
           {/* Action buttons */}

@@ -11,7 +11,7 @@ body,
 #root,
 .portfolio-wrapper {
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {

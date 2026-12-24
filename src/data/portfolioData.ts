@@ -23,16 +23,15 @@ export const PERSONAL_INFO = {
   name: 'Mukund Jagani',
   tagline: 'Salesforce Developer & Administrator | Web Developer',
   company: 'Mahardhi Techlabs LLP',
-  period: 'Sep 2025 – Present',
-  email: 'mukundjagani04@gmail.com',
+  period: 'Dec 2024 – Present',
+  email: 'mukundjagani@gmail.com',
   github: 'https://github.com/mukund2506',
   linkedin: 'https://linkedin.com/in/mukund-jagani',
-  location: 'India',
+  location: 'Surat, Gujarat, India',
   avatar: mukundPortrait,
   aboutParagraphs: [
-    "I am driven by continuous learning and tackling complex challenges to build scalable, high-quality solutions. I have hands-on experience in designing, customizing, and optimizing Salesforce solutions to meet business requirements and improve operational efficiency.",
-    "My Salesforce expertise covers both administration (User & security management, custom objects, validation rules, workflows, approval processes, reports, and dashboards) and development (Apex & Apex Triggers, Lightning Web Components [LWC], Visualforce, Aura Components, and Flows).",
-    "Additionally, I have strong supporting skills in web development, including HTML, CSS, JavaScript, Python, PHP, Bootstrap, AJAX, jQuery, JSON, SQL, and MongoDB."
+    'Salesforce Developer at Mahardhi Techlabs LLP since March 2025 (joined as a trainee in December 2024), with skills in Apex, Lightning Web Components, Aura, SOQL, Flows and user access management, working on Life Sciences projects.',
+    'Seeking a Salesforce Developer role where I can build reliable, user-friendly solutions that solve business problems.'
   ]
 };
 
@@ -43,46 +42,17 @@ export const EXPERIENCES = [
     period: 'Dec 2024 – Present',
     type: 'Full-time',
     isCurrent: true,
-    location: 'India',
-    description: 'Working on enterprise Salesforce customization, development, and automations.',
+    location: 'Surat, Gujarat, India',
+    description: 'Working on Salesforce projects in the Life Sciences domain for global pharmaceutical and biotechnology clients.',
     responsibilities: [
-      'Developing and customizing Salesforce solutions using Apex (classes, triggers, batch jobs), Aura Components, and Lightning Web Components (LWC).',
-      'Configuring declarative automations using Flow Builder (Record-Triggered Flows, Screen Flows) and approval processes.',
-      'Managing security architectures: Role Hierarchy, Profiles, Permission Sets, and Organization-Wide Defaults (OWD).',
-      'Implementing REST API integrations and optimizing SOQL/SOSL queries adhering strictly to Governor Limits.',
-      'Conducting unit testing and deployment verification ensuring high test coverage across all components.'
+      'Working on Salesforce projects in the Life Sciences domain for global pharmaceutical and biotechnology clients.',
+      'Developed Lightning (Aura) components with Apex controllers, including a query builder, Kanban board and filterable record catalog.',
+      'Built CSV data upload and import features with batch processing, import history and batch revert.',
+      'Wrote Apex test classes for import controllers and batch processors.',
+      'Generated Excel upload templates with ExcelJS, including instructions and lookup lists.',
+      'Joined as Salesforce Trainee (Dec 2024 – Feb 2025), learning Lightning Web Components (LWC) events and user access management with Profiles, Permission Sets and Public Groups.'
     ],
-    technologies: ['Apex', 'Apex Triggers', 'LWC', 'Aura Components', 'Salesforce Admin', 'Flows', 'SOQL', 'REST APIs', 'Git']
-  },
-   {
-    role: 'Python Developer',
-    company: 'Cognifyz Technologies · Internship',
-    period: 'May 2025 - Aug 2025 · 4 mos',
-    type: 'Internship',
-    isCurrent: false,
-    location: 'Remote',
-    description: 'Worked as a Python Developer Intern on core programming tasks and automation scripts.',
-    responsibilities: [
-      'Developed backend logic, data processing routines, and automation scripts using Python.',
-      'Utilized developer tools, version control with Git, and executed unit tests.',
-      'Collaborated remotely on software development deliverables and problem solving.'
-    ],
-    technologies: ['Python (Programming Language)', 'Developer Tools', 'Automation Scripts', 'Git']
-  },
-  {
-    role: 'Web & Salesforce Developer',
-    company: 'Freelance & Independent Projects',
-    period: '2023 – 2025',
-    type: 'Projects',
-    isCurrent: false,
-    location: 'India',
-    description: 'Built full-stack web applications and customized Salesforce CRM modules.',
-    responsibilities: [
-      'Engineered interactive frontend applications including Amazon Clone, Netflix Clone, and QR Generator.',
-      'Configured custom objects, validation rules, page layouts, and reports & dashboards in Salesforce.',
-      'Developed responsive UI interfaces utilizing HTML5, CSS3, JavaScript, Python, and SQL databases.'
-    ],
-    technologies: ['HTML5', 'CSS3', 'JavaScript', 'Python', 'PHP', 'Bootstrap', 'SQL']
+    technologies: ['Apex', 'Apex Triggers', 'Batch Apex', 'LWC', 'LWC Events', 'Aura Components', 'Claudeforce', 'Salesforce MCP Servers', 'SOQL', 'Flows', 'Experience Cloud', 'ExcelJS']
   }
 ];
 
@@ -93,6 +63,9 @@ export const SKILL_ITEMS: SkillProgress[] = [
   { name: 'Salesforce Admin & Security', level: 90, category: 'Salesforce' },
   { name: 'Approval Process & Flows', level: 85, category: 'Salesforce' },
   { name: 'Aura Components', level: 80, category: 'Salesforce' },
+  { name: 'Claudeforce (Salesforce + Claude)', level: 85, category: 'Salesforce' },
+  { name: 'Salesforce MCP Servers', level: 80, category: 'Salesforce' },
+  { name: 'Experience Cloud', level: 80, category: 'Salesforce' },
   { name: 'Visualforce', level: 80, category: 'Salesforce' },
 
   // Web Development

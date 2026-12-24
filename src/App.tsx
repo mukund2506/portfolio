@@ -9,22 +9,19 @@ import linkedinIcon from './assets/original/linkedin.png';
 import githubIcon from './assets/original/github.png';
 import emailIcon from './assets/original/email.png';
 import trailIcon from './assets/original/trail-logo.png';
-import amazonImg from './assets/original/amazon.png';
-import netflixImg from './assets/original/Netflix-Logo-2006-500x333-1.png';
-import qrImg from './assets/original/qr.jpg';
-import cognifyzLogo from './assets/original/cognifyz-logo.png';
 import mahardhiLogo from './assets/original/mahardhi-logo.svg';
+
+// Exact typing text array from https://mukund2506.github.io/portfolio/
+const TYPING_TEXTS = [
+  'Salesforce Developer',
+  'Salesforce Admin',
+  'Full Stack Developer'
+];
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [showTopBtn, setShowTopBtn] = useState(false);
 
-  // Exact typing text array from https://mukund2506.github.io/portfolio/
-  const typingTexts = [
-    'Salesforce Developer',
-    'Salesforce Admin',
-    'Full Stack Developer'
-  ];
   const [typedText, setTypedText] = useState('');
   const [textIndex, setTextIndex] = useState(0);
   const [charIndex, setCharIndex] = useState(0);
@@ -32,8 +29,8 @@ export default function App() {
 
   // Typing animation
   useEffect(() => {
-    const currentWord = typingTexts[textIndex];
-    let timer: NodeJS.Timeout;
+    const currentWord = TYPING_TEXTS[textIndex];
+    let timer: ReturnType<typeof setTimeout>;
 
     if (!isDeleting) {
       if (charIndex < currentWord.length) {
@@ -52,7 +49,7 @@ export default function App() {
         }, 60);
       } else {
         setIsDeleting(false);
-        setTextIndex(prev => (prev + 1) % typingTexts.length);
+        setTextIndex(prev => (prev + 1) % TYPING_TEXTS.length);
       }
     }
 
@@ -103,7 +100,6 @@ export default function App() {
             <ul className="nav-links">
               <li><a href="#about">About</a></li>
               <li><a href="#experience">Experience</a></li>
-              <li><a href="#projects">Projects</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
@@ -131,12 +127,11 @@ export default function App() {
               <span></span>
               <span></span>
             </div>
-            <div className={`menu-links ${menuOpen ? 'open' : ''}`}>
+            <ul className={`menu-links ${menuOpen ? 'open' : ''}`}>
               <li><a href="#about" onClick={() => setMenuOpen(false)}>About</a></li>
               <li><a href="#experience" onClick={() => setMenuOpen(false)}>Experience</a></li>
-              <li><a href="#projects" onClick={() => setMenuOpen(false)}>Projects</a></li>
               <li><a href="#contact" onClick={() => setMenuOpen(false)}>Contact</a></li>
-            </div>
+            </ul>
           </div>
         </nav>
 
@@ -161,19 +156,16 @@ export default function App() {
             </div>
 
             <div className="btn-container">
-              <a 
-                href="https://mukund2506.github.io/portfolio/asset/Mukund%20Jagani%20Resume%20Salesforce.pdf" 
-                target="_blank" 
+              <a
+                href={`${import.meta.env.BASE_URL}assets/aistudio/Mukund_Jagani_Resume_Salesforce_60851bff.pdf`}
+                target="_blank"
                 rel="noopener noreferrer"
+                className="btn btn-color-2"
               >
-                <button className="btn btn-color-2">
-                  See Resume
-                </button>
+                See Resume
               </a>
-              <a href="#contact">
-                <button className="btn btn-color-1">
-                  Contact Info
-                </button>
+              <a href="#contact" className="btn btn-color-1">
+                Contact Info
               </a>
             </div>
 
@@ -240,58 +232,17 @@ export default function App() {
 
                 <div className="company-badge-box">
                   <span className="experience-badge present-badge">
-                    Sep 2025 – Present
+                    Dec 2024 – Present
                   </span>
                 </div>
               </div>
 
               <p className="company-description">
-                Developing and customizing enterprise Salesforce solutions using Apex, Lightning Web Components (LWC), <strong>Aura Components</strong>, and Flow automations. Configuring custom objects, validation rules, user security, and REST API integrations adhering to Governor Limits.
+                Working on Salesforce projects in the <strong>Life Sciences</strong> domain for global pharmaceutical and biotechnology clients (joined as Salesforce Trainee in Dec 2024, promoted to Salesforce Developer in Mar 2025). Developed Lightning (Aura) components with Apex controllers including a query builder, Kanban board, and filterable record catalog; built CSV batch upload/import features with import history and batch revert; wrote Apex test classes; and generated Excel upload templates with ExcelJS.
               </p>
 
               <div className="company-tags">
-                {['Apex & Triggers', 'Lightning Web Components (LWC)', 'Aura Components', 'Flow Builder', 'Salesforce Admin', 'SOQL', 'REST APIs', 'Git'].map(skill => (
-                  <span key={skill} className="company-tag-pill">
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            {/* Cognifyz Technologies Internship */}
-            <div className="details-container company-card">
-              <div className="company-card-header">
-                <div className="company-logo-info">
-                  <div className="company-logo-box">
-                    <img 
-                      src={cognifyzLogo} 
-                      alt="Cognifyz Technologies logo" 
-                      className="company-logo-img" 
-                    />
-                  </div>
-                  <div className="company-title-box">
-                    <h2 className="company-role-title">
-                      Python Developer
-                    </h2>
-                    <p className="company-name">
-                      Cognifyz Technologies · <span className="company-sub-type">Internship</span>
-                    </p>
-                  </div>
-                </div>
-
-                <div className="company-badge-box">
-                  <span className="experience-badge intern-badge">
-                    May 2025 - Aug 2025 · 4 mos
-                  </span>
-                </div>
-              </div>
-
-              <p className="company-description">
-                Worked as a Python Developer Intern, developing backend logic, data processing routines, automation scripts, and working with developer tools.
-              </p>
-
-              <div className="company-tags">
-                {['Python (Programming Language)', 'Developer Tools', 'Automation Scripts', 'Backend Development', 'Git'].map(skill => (
+                {['Apex & Batch Apex', 'LWC & LWC Events', 'Aura Components', 'Claudeforce', 'Salesforce MCP Servers', 'SOQL', 'Flows', 'Experience Cloud', 'ExcelJS'].map(skill => (
                   <span key={skill} className="company-tag-pill">
                     {skill}
                   </span>
@@ -376,98 +327,34 @@ export default function App() {
                       <p>Intermediate</p>
                     </div>
                   </article>
-                  <article id="lastSkill">
+                  <article>
                     <img decoding="async" src={checkmarkIcon} alt="Experience icon" className="icon" />
                     <div>
                       <h3>LWC</h3>
                       <p>Experienced</p>
                     </div>
                   </article>
-                  <article id="lastSkill">
+                  <article>
                     <img decoding="async" src={checkmarkIcon} alt="Experience icon" className="icon" />
                     <div>
                       <h3>Apex &amp; Apex Trigger</h3>
                       <p>Experienced</p>
                     </div>
                   </article>
-                  <article id="lastSkill">
+                  <article>
                     <img decoding="async" src={checkmarkIcon} alt="Experience icon" className="icon" />
                     <div>
                       <h3>Aura Components</h3>
                       <p>Experienced</p>
                     </div>
                   </article>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Projects Section */}
-        <section id="projects">
-          <p className="section__text__p1">Browse My Recent</p>
-          <h1 className="title">Projects</h1>
-          <br />
-
-          <div className="experience-details-container">
-            <div className="about-containers">
-              {/* Amazon Clone */}
-              <div className="details-container color-container project-card">
-                <div className="article-container">
-                  <img decoding="async" src={amazonImg} alt="Amazone Clone" className="project-img" />
-                </div>
-                <h2 className="experience-sub-title project-title">Amazone Clone</h2>
-                <div className="btn-container project-btn-container">
-                  <a href="https://github.com/mukund2506" target="_blank" rel="noopener noreferrer">
-                    <button className="btn btn-color-2 project-btn">
-                      Github
-                    </button>
-                  </a>
-                  <a href="https://mukund2506.github.io/portfolio/amazon/home.html" target="_blank" rel="noopener noreferrer">
-                    <button className="btn btn-color-2 project-btn">
-                      Live Demo
-                    </button>
-                  </a>
-                </div>
-              </div>
-
-              {/* Netflix Clone */}
-              <div className="details-container color-container project-card">
-                <div className="article-container">
-                  <img decoding="async" src={netflixImg} alt="Netflix Clone" className="project-img" />
-                </div>
-                <h2 className="experience-sub-title project-title">Netflix Clone</h2>
-                <div className="btn-container project-btn-container">
-                  <a href="https://github.com/mukund2506" target="_blank" rel="noopener noreferrer">
-                    <button className="btn btn-color-2 project-btn">
-                      Github
-                    </button>
-                  </a>
-                  <a href="https://mukund2506.github.io/portfolio/netflix/home.html" target="_blank" rel="noopener noreferrer">
-                    <button className="btn btn-color-2 project-btn">
-                      Live Demo
-                    </button>
-                  </a>
-                </div>
-              </div>
-
-              {/* QR Generator */}
-              <div className="details-container color-container project-card">
-                <div className="article-container">
-                  <img decoding="async" src={qrImg} alt="Qr Genrater" className="project-img" />
-                </div>
-                <h2 className="experience-sub-title project-title">Qr Genrater</h2>
-                <div className="btn-container project-btn-container">
-                  <a href="https://github.com/mukund2506" target="_blank" rel="noopener noreferrer">
-                    <button className="btn btn-color-2 project-btn">
-                      Github
-                    </button>
-                  </a>
-                  <a href="https://mukund2506.github.io/portfolio/qrgenrate/home.html" target="_blank" rel="noopener noreferrer">
-                    <button className="btn btn-color-2 project-btn">
-                      Live Demo
-                    </button>
-                  </a>
+                  <article>
+                    <img decoding="async" src={checkmarkIcon} alt="Experience icon" className="icon" />
+                    <div>
+                      <h3>Claudeforce</h3>
+                      <p>Salesforce + Claude</p>
+                    </div>
+                  </article>
                 </div>
               </div>
             </div>
@@ -501,7 +388,6 @@ export default function App() {
               <ul className="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
               </ul>
             </div>
